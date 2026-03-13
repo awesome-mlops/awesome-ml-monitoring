@@ -7,6 +7,7 @@ A curated list of awesome open source tools and commercial products for monitori
  * [Datatile](https://github.com/polyaxon/datatile): A library for managing, summarizing, and visualizing data.
  * [DataProfiler](https://github.com/capitalone/DataProfiler): A Python library designed to make data analysis, monitoring and sensitive data detection easy.
  * [Deepchecks](https://github.com/deepchecks/deepchecks): Test Suites for Validating ML Models & Data. Deepchecks is a Python package for comprehensively validating your machine learning models and data with minimal effort.
+ * [DriftWatch](https://github.com/GenesisClawbot/llm-drift): LLM behavioral drift detection SaaS. Monitors prompt outputs across AI providers and alerts teams when model behavior silently changes between versions.
  * [Evidently](https://github.com/evidentlyai/evidently): Interactive reports to analyze ML models during validation or production monitoring.
  * [Fiddler](https://www.fiddler.ai/): Monitor, explain, and analyze your AI in production.
  * [Great Expectations](https://github.com/great-expectations/great_expectations): Helps data teams eliminate pipeline debt, through data testing, documentation, and profiling.
