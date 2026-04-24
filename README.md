@@ -18,4 +18,5 @@ A curated list of awesome open source tools and commercial products for monitori
  * [Whylogs](https://github.com/whylabs/whylogs): The open source standard for data logging. Enables ML monitoring and observability.
  * [ydata-quality](https://github.com/ydataai/ydata-quality): Data Quality assessment with one line of code.
  * [Yellowbrick](https://github.com/DistrictDataLabs/yellowbrick): Visual analysis and diagnostic tools to facilitate machine learning model selection.
+ * [KubeStellar Console](https://github.com/kubestellar/console): Open source AI-powered multi-cluster Kubernetes dashboard with GPU monitoring and benchmark streaming for ML workloads. Provides real-time observability across hybrid edge and cloud environments. CNCF Sandbox project (Apache 2.0).
  * [Soda Core](https://github.com/sodadata/soda-core): Data profiling, testing, and monitoring for SQL accessible data.
