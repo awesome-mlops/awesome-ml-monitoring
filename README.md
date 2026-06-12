@@ -2,6 +2,7 @@
 
 A curated list of awesome open source tools and commercial products for monitoring data quality, monitoring model performance, and profiling data 🚀
 
+ * [Adaptive Reliability Layer](https://github.com/pberlizov/adaptive-reliability-layer): Bounded controller for production ML under distribution shift — detects drift, learns from delayed labels, and defers unnecessary retrains.
  * [Aporia](https://www.aporia.com/): Observability with customized monitoring and explainability for ML models.
  * [Arize](https://github.com/Arize-ai/client_python): An end-to-end ML observability and model monitoring platform.
  * [Datatile](https://github.com/polyaxon/datatile): A library for managing, summarizing, and visualizing data.
