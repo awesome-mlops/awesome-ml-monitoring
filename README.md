@@ -9,6 +9,7 @@ A curated list of awesome open source tools and commercial products for monitori
  * [Deepchecks](https://github.com/deepchecks/deepchecks): Test Suites for Validating ML Models & Data. Deepchecks is a Python package for comprehensively validating your machine learning models and data with minimal effort.
  * [Evidently](https://github.com/evidentlyai/evidently): Interactive reports to analyze ML models during validation or production monitoring.
  * [Fiddler](https://www.fiddler.ai/): Monitor, explain, and analyze your AI in production.
+ * [Future AGI](https://github.com/future-agi/future-agi): Open-source platform to simulate, evaluate, trace, guardrail, route, and optimize LLM and AI agent apps in one feedback loop, so agents don't just get monitored, they self-improve. Self-hostable. Apache-2.0.
  * [Great Expectations](https://github.com/great-expectations/great_expectations): Helps data teams eliminate pipeline debt, through data testing, documentation, and profiling.
  * [Manifold](https://github.com/uber/manifold): A model-agnostic visual debugging tool for machine learning.
  * [Netron](https://github.com/lutzroeder/netron): Visualizer for neural network, deep learning, and machine learning models.
